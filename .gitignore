@@ -1,0 +1,40 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+cookies.txt
+*.pem
+*.key
+
+# Generated files and media
+work/
+output/
+*.mp4
+*.wav
+*.mp3
+*.m4a
+*.srt
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
